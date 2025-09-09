@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .container{
+            grid-template-rows: 20px,20px,20px,20px;
+            background-color: rgb(0, 255, 157);
+            padding: 10px;
+            justify-content:space-between;
+
+
+        }
+    .grid{
+        background-color: pink;
+        border: 1px solid rgb(0, 0, 0);
+        display: grid;
+        border-radius: 30px;
+        align-content: center;
+        align-content:space-around;
+        max-height: 30px;
+        min-height: 10px;
+        min-width: 80px;
+        grid-auto-rows: 2fr  1fr 2fr ;
+        grid-auto-columns: 2fr 2fr;
+        grid-auto-flow: "box1" "box2" "box3";
+
+    }
+    </style>
+    <div class="container">
+    <div class="grid">sindhu</div>
+    <div class="grid">mallareddy</div>
+    <div class="grid">name</div>
+    <div class="grid">engineering</div>
+    <div class="grid">5</div>
+    <div class="grid">6</div>
+    <div class="grid">7</div>
+    <div class="grid">8</div>
+
+
+</body>
+</html>
